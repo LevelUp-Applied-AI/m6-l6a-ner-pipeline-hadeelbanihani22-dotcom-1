@@ -1,0 +1,68 @@
+
+
+[
+  {
+    "label": "CLIMATE_EVENT",
+    "pattern": "COP28"
+  },
+  {
+    "label": "CLIMATE_EVENT",
+    "pattern": "COP 28"
+  },
+  {
+    "label": "CLIMATE_EVENT",
+    "pattern": "COP27"
+  },
+  {
+    "label": "CLIMATE_EVENT",
+    "pattern": "COP 27"
+  },
+
+  {
+    "label": "AGREEMENT",
+    "pattern": "Paris Agreement"
+  },
+  {
+    "label": "AGREEMENT",
+    "pattern": "Kyoto Protocol"
+  },
+  {
+    "label": "AGREEMENT",
+    "pattern": "Glasgow Climate Pact"
+  },
+
+  {
+    "label": "REPORT",
+    "pattern": "IPCC AR6"
+  },
+  {
+    "label": "REPORT",
+    "pattern": "Sixth Assessment Report"
+  },
+  {
+    "label": "REPORT",
+    "pattern": "AR6 report"
+  },
+
+  {
+    "label": "POLICY",
+    "pattern": "National Adaptation Plan"
+  },
+  {
+    "label": "POLICY",
+    "pattern": "climate adaptation strategy"
+  },
+  {
+    "label": "POLICY",
+    "pattern": "net zero strategy"
+  },
+
+  {
+    "label": "THRESHOLD",
+    "pattern": "1.5°C"
+  },
+  {
+    "label": "THRESHOLD",
+    "pattern": "2°C target"
+  }
+]
